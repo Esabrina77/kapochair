@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # 1) On permet d'accéder à 'public' par /eshop/ même si on n'écrit pas /eshop/ dans l'URL
+    RewriteCond %{REQUEST_URI} !^/eshop/
+    RewriteRule ^(.*)$ /eshop/$1 [L]
+
+    # 2) Tout ce qui ne vise pas déjà public/ dans le dossier public/ est redirigé en interne :
+    #    src/ et config/ deviennent inaccessibles par une URL.
+    RewriteCond %{REQUEST_URI} ^/eshop/public/
+    RewriteRule ^((?!public/).*)$ public/$1 [L]
+</IfModule>
