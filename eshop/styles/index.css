@@ -1,0 +1,133 @@
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1c3f3a;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* Navigation centrale */
+.links-nav {
+  display: flex;
+  gap: 30px;
+}
+
+.links-nav a {
+  text-decoration: none;
+  color: #58736e;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding-bottom: 4px;
+}
+
+.links-nav a.active,
+.links-nav a:hover {
+  color: #1c3f3a;
+  font-weight: 600;
+  border-bottom: 2px solid #1c3f3a;
+}
+
+/* Actions a droite (Icones) */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Section Hero */
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 60px 60px 60px;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Colonne texte (gauche) */
+.hero-text-col {
+  max-width: 500px;
+}
+
+.hero-text-col h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  line-height: 1.2;
+  color: #1c3f3a;
+  margin-bottom: 20px;
+}
+
+.hero-text-col p {
+  font-size: 1rem;
+  color: #58736e;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Bouton principal */
+.btn-primary {
+  display: inline-block;
+  background-color: #5e8077;
+  color: #ffffff;
+  padding: 14px 32px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #4a6860;
+}
+
+/* Colonne image (droite) */
+.hero-image-col img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* Responsive pour petits ecrans */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text-col {
+    max-width: 100%;
+  }
+
+  .hero-image-col img {
+    max-width: 100%;
+  }
+}

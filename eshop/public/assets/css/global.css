@@ -1,0 +1,128 @@
+/* Reset de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #ebf0ec;
+  color: #1c3f3a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==========================================================================
+   En-tête du site (#site-header)
+   ========================================================================== */
+#site-header,
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 45px;
+  background-color: #ffffff;
+  border-bottom: 1px solid rgba(28, 63, 58, 0.08);
+  box-shadow: 0 2px 12px rgba(28, 63, 58, 0.04);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(8px);
+}
+
+/* Logo de marque */
+#site-header .header-brand .logo,
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1c3f3a;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+#site-header .header-brand .logo img,
+.logo img {
+  height: 26px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Navigation centrale */
+.links-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.links-nav a {
+  text-decoration: none;
+  color: #58736e;
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding: 6px 0;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.links-nav a.active,
+.links-nav a:hover {
+  color: #1c3f3a;
+  font-weight: 600;
+  border-bottom: 2px solid #1c3f3a;
+}
+
+/* Actions à droite (icônes / logos en petite taille) */
+#site-header .header-actions,
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+#site-header .icon-btn,
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 6px;
+  border-radius: 50%;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#site-header .icon-btn:hover,
+.icon-btn:hover {
+  background-color: rgba(28, 63, 58, 0.07);
+  transform: translateY(-1px);
+}
+
+/* Contrainte de petite taille pour tous les logos et icônes */
+#site-header .icon-btn img,
+#site-header .header-actions img,
+#site-header .icon,
+.icon {
+  width: 20px;
+  height: 20px;
+  max-width: 20px;
+  max-height: 20px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Footer */
+footer {
+  background-color: #0a0a0a22;
+  color: #58736e;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.88rem;
+}
